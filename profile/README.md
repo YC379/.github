@@ -1,4 +1,4 @@
-# Salut, moi c'est YC379 ! 👋
+# Salut, moi c'est YC379
 
 🎓 Étudiant en **2e année de BUT Informatique**
 💡 Passionné par le développement logiciel, l'algorithmique et la conception d'interfaces (UI/UX)  
@@ -30,12 +30,3 @@
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-### 📊 Statistiques GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YC379&show_icons=true&theme=tokyonight&hide_border=true&locale=fr" alt="Statistiques GitHub de YC379" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YC379&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="Langages les plus utilisés" height="165" />
-</p>
