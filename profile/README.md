@@ -1,6 +1,6 @@
 # Salut, moi c'est YC379
 
-🎓 Étudiant en **2e année de BUT Informatique**
+🎓 Étudiant en **2e année de BUT Informatique**                              
 💡 Passionné par le développement logiciel, l'algorithmique et la conception d'interfaces (UI/UX)  
 
 ---
